@@ -88,8 +88,8 @@ Security  │ Provably Fair · JWT RS256 · initData HMAC · Rate limiting
 
 `fxranxklin@proton.me` · mention **From GitHub**
 
-| Network | Address |
+<!-- | Network | Address |
 |---|---|
 | USDT TRC20 | `TSE6qB5efLq3bVuTrnU3FRvtEYQ9ktjUj4` |
 | BTC | `1HS2bhG8VfMYaswFR3ww1yuXc9kb3hPteJ` |
-| TON | `UQBuos0kN79t29fYUmPkk4J0S60RwxcsSuFJ8v-fYdcHqZ7e` |
+| TON | `UQBuos0kN79t29fYUmPkk4J0S60RwxcsSuFJ8v-fYdcHqZ7e` | -->
